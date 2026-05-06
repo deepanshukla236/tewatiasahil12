@@ -1,86 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sahil Tewatia</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background: #2c3e50;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-            margin: 10px;
-            background: white;
-            border-radius: 10px;
-        }
-        h2 {
-            color: #2c3e50;
-        }
-        .container {
-            max-width: 900px;
-            margin: auto;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahil Tewatia | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1d2b64, #f8cdda);
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: white;
+      color: #1d2b64;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #333;
+      color: white;
+    }
+
+    section {
+      margin: 40px 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+  </style>
 </head>
+
 <body>
 
 <header>
+  <div>
     <h1>Sahil Tewatia</h1>
     <p>Biotechnology Student | Future Marketing Manager</p>
-    <p>Email: tewatiasahil1207@gmail.com | Phone: +91 8930218560</p>
+    <p>📧 tewatiasahil1207@gmail.com | 📱 +91 8930218560</p>
+    <button class="btn" onclick="scrollToSection()">Explore</button>
+  </div>
 </header>
 
-<div class="container">
+<div class="container" id="main">
 
-<section>
-    <h2>About Me</h2>
-    <p>
-        I am a 1st-year B.Tech Biotechnology student at LPU. I aspire to become a marketing manager in top global companies, especially in countries like Germany.
-    </p>
-</section>
+  <section>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a Biotechnology student at LPU with a vision to become a global marketing leader. 
+        I am passionate about combining science with business strategy to create impactful solutions.
+      </p>
+    </div>
+  </section>
 
-<section>
-    <h2>Education</h2>
-    <p><strong>B.Tech in Biotechnology (2025–2029)</strong><br>
-    Lovely Professional University, Punjab<br>
-    GPA: 8.0</p>
+  <section>
+    <div class="card">
+      <h2>Education</h2>
+      <p><strong>B.Tech Biotechnology (2025–2029)</strong><br>Lovely Professional University<br>GPA: 8.0</p>
+      <br>
+      <p><strong>MBA (Planned)</strong><br>Mannheim Business School, Germany<br>GPA: 8.5</p>
+    </div>
+  </section>
 
-    <p><strong>MBA (Planned: 2030–2032)</strong><br>
-    Mannheim Business School, Germany<br>
-    GPA: 8.5</p>
-</section>
+  <section>
+    <div class="card">
+      <h2>Experience</h2>
+      <p><strong>Research Intern – Max Planck Society</strong><br>
+      Biotechnology research, experimental design, and data analysis.</p>
+      <br>
+      <p><strong>Business Analytics Intern – Siemens</strong><br>
+      Data analysis, business operations, and optimization strategies.</p>
+    </div>
+  </section>
 
-<section>
-    <h2>Experience</h2>
-    <p><strong>Research Intern – Max Planck Society (2027)</strong><br>
-    Worked on biotechnology research, experimental design, and data analysis.</p>
-
-    <p><strong>Business Analytics Intern – Siemens (2028–2029)</strong><br>
-    Gained experience in data analysis, business operations, and process optimization.</p>
-</section>
-
-<section>
-    <h2>Skills</h2>
-    <ul>
-        <li>Data Analysis</li>
-        <li>Business Strategy</li>
-        <li>Financial Understanding</li>
-        <li>Problem Solving</li>
-        <li>Leadership</li>
-        <li>Languages: English, German</li>
-    </ul>
-</section>
+  <section>
+    <div class="card">
+      <h2>Skills</h2>
+      <ul>
+        <li>✔ Data Analysis</li>
+        <li>✔ Business Strategy</li>
+        <li>✔ Financial Understanding</li>
+        <li>✔ Leadership</li>
+        <li>✔ Problem Solving</li>
+        <li>✔ Languages: English, German</li>
+      </ul>
+    </div>
+  </section>
 
 </div>
+
+<footer>
+  <p>© 2026 Sahil Tewatia | Portfolio</p>
+</footer>
+
+<script>
+  function scrollToSection() {
+    document.getElementById("main").scrollIntoView({ behavior: "smooth" });
+  }
+</script>
 
 </body>
 </html>
